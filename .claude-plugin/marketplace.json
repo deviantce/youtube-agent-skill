@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "youtube-agent-skill",
+  "description": "유튜브 채널을 굴리는 Claude 스킬 묶음",
+  "owner": {
+    "name": "Deviantce",
+    "url": "https://www.deviantce.com"
+  },
+  "plugins": [
+    {
+      "name": "youtube-agent",
+      "description": "터진 영상 찾기, 제목 점수, 설명란 검사, 쇼츠 검사, 채널 점검을 포함한 유튜브용 Claude 스킬 13개.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/deviantce/youtube-agent-skill"
+    }
+  ]
+}

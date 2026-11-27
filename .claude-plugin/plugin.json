@@ -1,0 +1,21 @@
+{
+  "name": "youtube-agent",
+  "description": "유튜브 채널을 굴리는 Claude 스킬 13개: 평소 조회수의 몇 배인지로 터진 영상 찾기, 제목 점수, 설명란과 챕터 검사, 쇼츠와 썸네일 검사, 채널 점검, 한 주 계획, 고정 댓글, 한국어 AI 말투 걷어 내기.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Deviantce",
+    "url": "https://www.deviantce.com"
+  },
+  "homepage": "https://github.com/deviantce/youtube-agent-skill",
+  "repository": "https://github.com/deviantce/youtube-agent-skill",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "shorts",
+    "content",
+    "writing",
+    "humanizer",
+    "korean",
+    "marketing"
+  ]
+}
